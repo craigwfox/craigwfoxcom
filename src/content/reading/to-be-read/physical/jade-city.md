@@ -7,7 +7,7 @@ title: Jade City
 series: The Green Bone Saga
 series-number: "1"
 storyGraph: https://app.thestorygraph.com/books/c6eac4ac-26a7-42d6-80ec-b8ea7b219453
-readType: ebook
+readType: paperback
 owned: true
 ratingBook:
 startDate:
