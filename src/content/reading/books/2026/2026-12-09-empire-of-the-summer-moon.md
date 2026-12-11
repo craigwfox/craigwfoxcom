@@ -7,9 +7,9 @@ series-number:
 storyGraph: https://app.thestorygraph.com/books/754d815e-6183-47d9-847e-842749d029c7
 readType: ebook
 owned: true
-ratingBook:
+ratingBook: 3.5
 startDate: 2026-10-26
-endDate:
+endDate: 2026-12-09
 isbn: "9781416597155"
 author:
   - S.C. Gwynne
@@ -21,7 +21,7 @@ genres:
   - biography
   - history
   - native-american
-Finished: Reading
+Finished: Finished
 Notebook: Non-fiction Journal v1
 ---
 
