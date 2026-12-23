@@ -145,13 +145,24 @@ const booksByYearItems = Object.values(booksByYear).sort(
 								<tr>
 									<th scope="row">Books:</th>
 									<td
-										><span>{yearCounts.booksRead}</span></td
+										><span
+											>{
+												new Intl.NumberFormat().format(
+													yearCounts.booksRead,
+												)
+											}</span
+										></td
 									>
 								</tr>
 								<tr>
 									<th scope="row">Pages:</th>
 									<td
-										><span>{yearCounts.pagesTotal}</span
+										><span
+											>{
+												new Intl.NumberFormat().format(
+													yearCounts.pagesTotal,
+												)
+											}</span
 										></td
 									>
 								</tr>

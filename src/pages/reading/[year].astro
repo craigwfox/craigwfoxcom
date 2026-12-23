@@ -160,7 +160,13 @@ yearCounts.most = Object.values(yearCounts.years).sort(
 								</tr>
 								<tr>
 									<th scope="row">Pages:</th>
-									<td>{yearCounts.pagesTotal}</td>
+									<td
+										>{
+											new Intl.NumberFormat().format(
+												yearCounts.pagesTotal,
+											)
+										}</td
+									>
 								</tr>
 								{
 									Object.values(yearCounts.years).map(
