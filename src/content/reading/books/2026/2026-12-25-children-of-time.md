@@ -9,9 +9,9 @@ series-number: "1"
 storyGraph: https://app.thestorygraph.com/books/d08b67a1-86a7-401d-a235-943b3ad63a4b
 readType: ebook
 owned: true
-ratingBook:
+ratingBook: 4.5
 startDate: 2026-12-15
-endDate:
+endDate: 2026-12-25
 isbn: "9780316452496"
 author:
   - Adrian Tchaikovsky
@@ -21,7 +21,7 @@ pageCount: 600
 bookType: fiction
 genres:
   - science fiction
-Finished: Reading
+Finished: Finished
 Notebook: Reading Log Volume 2
 bookClubMonth: 01-January
 ---
